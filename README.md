@@ -35,7 +35,8 @@ plt.show()
 
 ```
 ## Output
-![output](Screenshot%202025-10-30%20115046.png)
+<img width="983" height="737" alt="image" src="https://github.com/user-attachments/assets/95be73f7-9812-4f54-ab36-dda2b3b21927" />
+<img width="862" height="650" alt="image" src="https://github.com/user-attachments/assets/33555371-6b29-41d3-a99b-9aa456479396" />
 
 ## Result
 Thus the univariate Linear Regression was implemented to fit a straight line using least squares.
